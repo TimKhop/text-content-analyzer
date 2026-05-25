@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.idea/
+*.log
+habr_model_artifacts/
+habr_rubert/
+habr_scientific_artifacts/
